@@ -5,7 +5,7 @@
 # is free, and the whole point of the split is to keep bytes off the billed host.
 # See README.md.
 
-FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS builder
+FROM node:26-alpine@sha256:df75aada7d777a1df91caffb68473c444bd6c9704280d878e6d66b4f638a58d3 AS builder
 WORKDIR /app
 # Dependencies first, so a source-only change doesn't reinstall them.
 COPY package.json package-lock.json ./
