@@ -1,4 +1,4 @@
-FROM rust:latest@sha256:197e079cca950a0a98a9f397bc58ba4a2f5880904437a92cd43c02bf42245401 AS builder
+FROM rust:latest@sha256:825e59cabe06ced99029c86586ef92dc2635d0165008d78f5abc96641a9ec33c AS builder
 
 WORKDIR /app
 COPY src/ ./src/
